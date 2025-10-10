@@ -198,3 +198,8 @@ body {
 .animate-fade-in {
     animation: fadeIn 0.6s ease-out;
 }
+
+@font-face {
+    font-family: inherit;
+    src: url();
+}

@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./assets/styles.css">
+    <link rel="preload" as="image" href="./assets/images/hero-image.avif" type="image/avif">
     <script>
         tailwind.config = {
             theme: {
@@ -49,7 +50,7 @@
     <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
         <div class="container mx-auto px-6 flex justify-between items-center">
             <div class="flex items-center">
-                <h1 class="text-2xl font-orbitron font-bold gradient-text"><a href="index.html" class="nav-link" title="Home">NEXUS ESPORTS</a></h1>
+                <div class="text-2xl font-orbitron font-bold gradient-text"><a href="index.html" aria-label="NEXUS ESPORTS" title="NEXUS ESPORTS">NEXUS ESPORTS</a></div>
             </div>
             <div class="hidden md:flex space-x-8">
                 <!-- changed #home to index.html -->
@@ -177,7 +178,7 @@
         </div>
     </section>
     <!-- Footer -->
-    <footer class="py-12 bg-card-bg border-t border-gray-800">
+    <footer class="py-12 bg-card-bg border-t border-gray-800" aria-label="Footer">
         <div class="container mx-auto px-6">
             <div class="flex flex-col md:flex-row justify-between items-center">
                 <div class="mb-6 md:mb-0">
@@ -185,19 +186,19 @@
                     <p class="text-gray-400 mt-2">The future of competitive gaming</p>
                 </div>
                 <div class="flex space-x-6">
-                    <a href="https://x.com/NexusGamingRo" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="https://x.com/NexusGamingRo" target='_blank' title="Twitter/X" aria-label="Twitter/X" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-twitter text-xl"></i>
                     </a>
-                    <a href="https://discord.com/channels/989199793362436177/989199794729808008" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="https://discord.com/channels/989199793362436177/989199794729808008" target='_blank' title="Discord" aria-label="Discord" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-discord text-xl"></i>
                     </a>
-                    <a href="https://www.instagram.com/nexus_.esports/" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="https://www.instagram.com/nexus_.esports/" target='_blank' title="Instagram" aria-label="Instagram" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-instagram text-xl"></i>
                     </a>
-                    <a href="https://www.twitch.tv/Nexus" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="https://www.twitch.tv/Nexus" target='_blank' title="Twitch" aria-label="Twitch" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-twitch text-xl"></i>
                     </a>
-                    <a href="https://www.youtube.com/@nexusesports" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="https://www.youtube.com/@nexusesports" target='_blank' title="YouTube" aria-label="YouTube" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-youtube text-xl"></i>
                     </a>
                 </div>
